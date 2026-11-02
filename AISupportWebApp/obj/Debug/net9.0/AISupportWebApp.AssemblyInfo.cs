@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AISupportWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+291cc87f9f285bf79b9dd904d0ccd7b72feae670")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7d08ec0a40eb03c82232417fc7b4e9933bd86af")]
 [assembly: System.Reflection.AssemblyProductAttribute("AISupportWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AISupportWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
