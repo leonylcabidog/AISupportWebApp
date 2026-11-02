@@ -1,0 +1,41 @@
+﻿@using AISupportWebApp.Services
+@model List<Ticket>
+
+@{
+    ViewData["Title"] = "Ticket List";
+}
+
+<h1>Ticket List Page</h1>
+<a class="btn btn-primary" asp-area="" asp-controller="Ticket" asp-action="Create">Add a Ticket</a>
+<table class="table">
+	<thead>
+		<tr>
+			<td>ID</td>
+			<td>Title</td>
+			<td>Description</td>
+			<td>Category</td>
+			<td>Status</td>
+			<td>Created By</td>
+			<td>Date Created</td>
+			<td>Actions</td>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var ticket in Model)
+		{
+			<tr>
+				<td>@ticket.TicketID</td>
+				<td>@ticket.Title</td>
+				<td>@(ticket.Description?.Truncate(100))</td>
+				<td>@ticket.Category?.CategoryName</td>
+				<td>@ticket.Status?.StatusName</td>
+				<td>@ticket.CreatedBy</td>
+				<td>@ticket.CreatedDate.ToString("MM/dd/yyyy")</td>
+				<td>
+					<a asp-controller="Ticket" asp-action="Details" asp-route-id="@ticket.TicketID" class="btn btn-info btn-sm">Ticket Details</a>
+					<a asp-controller="Ticket" asp-action="Edit" asp-route-id="@ticket.TicketID" class="btn btn-primary btn-sm">Edit</a>
+					<a asp-controller="Ticket" asp-action="Delete" asp-route-id="@ticket.TicketID" class="btn btn-danger btn-sm">Delete</a>
+				</td>
+			</tr>
+		}
+</table>

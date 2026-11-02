@@ -1,0 +1,27 @@
+﻿@model List<Status>
+<h3>Status List</h3>
+<a class="btn btn-primary" asp-area="" asp-controller="Status" asp-action="Create">Add a Status</a>
+<table class="table">
+	<thead>
+		<tr>
+			<th>ID</th>
+			<th>Name</th>
+			<th>Description</th>
+			<th>Actions</th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach (var status in Model)
+		{
+			<tr>
+				<td>@status.StatusID</td>
+				<td>@status.StatusName</td>
+				<td>@status.Description</td>
+				<td>
+					<a asp-controller="Status" asp-action="Edit" asp-route-id="@status.StatusID" class="btn btn-primary btn-sm">Edit</a>
+					<a asp-controller="Status" asp-action="Delete" asp-route-id="@status.StatusID" class="btn btn-danger btn-sm">Delete</a>
+				</td>
+			</tr>
+		}
+	</tbody>
+</table>

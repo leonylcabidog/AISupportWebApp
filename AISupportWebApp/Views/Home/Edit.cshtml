@@ -1,0 +1,58 @@
+﻿@using Microsoft.AspNetCore.Identity
+
+@inject SignInManager<AppUser> SignInManager
+@inject UserManager<AppUser> UserManager
+
+@model Ticket
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title fw-semibold mb-4">Edit Ticket</h5>
+        <div class="card">
+            <div class="card-body">
+                <form method="post" asp-action="Edit">
+                    <div class="mb-3">
+                        <input type="hidden" asp-for="TicketID" />
+                        @* <input type="hidden" asp-for="StatusID" /> *@
+                        <label asp-for="Title" class="form-label">Title</label>
+                        <input asp-for="Title" class="form-control" />
+                        <span asp-validation-for="Title" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="Description">Description</label>
+                        <textarea asp-for="Description" class="form-control" style="min-height: 150px;"></textarea>
+                        <span asp-validation-for="Description" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="CategoryID">Category</label>
+                        <select asp-for="CategoryID" class="form-select" asp-items="ViewBag.Categories">
+                            <option value="">-- Select Category --</option>
+                        </select>
+                        <span asp-validation-for="CategoryID" class="text-danger"></span>
+                    </div>
+                    <div class="mb-3">
+                        <label asp-for="AssignedTo">Assigned To</label>
+
+                        @if (User.IsInRole("Agent"))
+                        {
+                            <select asp-for="AssignedTo" class="form-select" asp-items="ViewBag.Users">
+                                <option value="">-- Unassigned --</option>
+                            </select>
+                        }
+                        else
+                        {
+                            <input asp-for="AssignedTo" class="form-control" readonly />
+                        }
+
+                        <span asp-validation-for="AssignedTo" class="text-danger"></span>
+                    </div>
+
+                    <select asp-for="StatusID" class="form-select" asp-items="ViewBag.Statuses">
+                        <option value="">-- Select Status --</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">Edit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

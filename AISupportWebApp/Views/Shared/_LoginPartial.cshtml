@@ -1,0 +1,57 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using AISupportWebApp.Models
+@inject SignInManager<AppUser> SignInManager
+@inject UserManager<AppUser> UserManager
+
+@if (!SignInManager.IsSignedIn(User))
+{
+    <li class="nav-small-cap">
+        <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+        <span class="hide-menu">AUTH</span>
+    </li>
+    <li class="sidebar-item">
+        <a class="sidebar-link" asp-area="Identity" asp-page="/Account/Register" aria-expanded="false">
+            <span>
+                <i class="ti ti-user-plus"></i>
+            </span>
+            <span class="hide-menu">Register</span>
+        </a>
+    </li>
+    <li class="sidebar-item">
+        <a class="sidebar-link" asp-area="Identity" asp-page="/Account/Login" aria-expanded="false">
+            <span>
+                <i class="ti ti-login"></i>
+            </span>
+            <span class="hide-menu">Login</span>
+        </a>
+    </li>
+}
+else if (SignInManager.IsSignedIn(User))
+{
+@*     <li class="nav-small-cap">
+        <i class="ti ti-dots nav-small-cap-icon fs-4"></i>
+        <span class="hide-menu">AUTH</span>
+    </li> *@
+    @if (User.IsInRole("Admin"))
+    {
+        <li class="sidebar-item">
+            <a class="sidebar-link" asp-area="Identity" asp-page="/Account/Register" aria-expanded="false">
+                <span>
+                    <i class="ti ti-user-plus"></i>
+                </span>
+                <span class="hide-menu">Register</span>
+            </a>
+        </li>
+    }
+    <li class="sidebar-item">
+        <a class="sidebar-link" asp-area="Identity" asp-page="/Account/Manage/Index" aria-expanded="false">
+            <span>
+                <i class="ti ti-user"></i>
+            </span>
+            <span class="hide-menu">My Profile</span>
+        </a>
+    </li>
+
+}
+
+

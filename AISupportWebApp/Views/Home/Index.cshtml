@@ -1,0 +1,88 @@
+﻿@using AISupportWebApp.Services
+@using Microsoft.AspNetCore.Identity
+
+@inject SignInManager<AppUser> SignInManager
+@inject UserManager<AppUser> UserManager
+@model List<Ticket>
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+<div class="card">
+    <div class="card-body">
+        <div class="d-sm-flex d-block align-items-center justify-content-between mb-9">
+            <div class="mb-3 mb-sm-0">
+                <h5 class="card-title fw-semibold">Dashboard</h5>
+            </div>
+            <div>
+                <a class="btn btn-outline-primary m-1" asp-area="" asp-controller="Home" asp-action="Create">Create a Ticket</a>
+            </div>
+        </div>
+        @if (Model == null || !Model.Any())
+        {
+            <p class="mb-0">
+                No tickets found.
+            </p>
+        }
+        else
+        {
+
+            <div class="table-responsive">
+                <table class="table text-nowrap mb-0 align-middle">
+                    <thead class="text-dark fs-4">
+                        <tr>
+                            <th class="border-bottom-0">
+                                <h6 class="fw-semibold mb-0">ID</h6>
+                            </th>
+                            <th class="border-bottom-0">
+                                <h6 class="fw-semibold mb-0">Title / Description</h6>
+                            </th>
+                            <th class="border-bottom-0">
+                                <h6 class="fw-semibold mb-0">Status</h6>
+                            </th>
+                            @if (SignInManager.IsSignedIn(User) && !User.IsInRole("Client"))
+                            {
+                                <th class="border-bottom-0">
+                                    <h6 class="fw-semibold mb-0">Created By</h6>
+                                </th>
+                            }
+                            <th class="border-bottom-0">
+                                <h6 class="fw-semibold mb-0">Date Created</h6>
+                            </th>
+                            <th class="border-bottom-0">
+                                <h6 class="fw-semibold mb-0">Actions</h6>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var ticket in Model)
+                        {
+                            <tr>
+                                <td class="border-bottom-0">
+                                    <h6 class="fw-semibold mb-0">@ticket.TicketID</h6>
+                                </td>
+                                <td class="border-bottom-0">
+                                    <h6 class="fw-semibold mb-1"><a asp-controller="Home" asp-action="Details" asp-route-id="@ticket.TicketID">@ticket.Title</a></h6>
+                                    <span class="fw-normal">@(ticket.Description?.Truncate(50))</span>
+                                </td>
+                                <td class="border-bottom-0"><p class="mb-0 fw-normal">@ticket.Status?.StatusName</p></td>
+                                @if (SignInManager.IsSignedIn(User) && !User.IsInRole("Client"))
+                                {
+                                    <td class="border-bottom-0"><p class="mb-0 fw-normal">@ticket.CreatedBy</p></td>
+                                }
+                                
+                                <td class="border-bottom-0"><p class="mb-0 fw-normal">@ticket.CreatedDate.ToString("MM/dd/yyyy")</p></td>
+                                <td class="border-bottom-0">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <a asp-controller="Home" asp-action="Delete" asp-route-id="@ticket.TicketID" class="btn btn-danger m-1">Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+        
+    </div>
+</div>

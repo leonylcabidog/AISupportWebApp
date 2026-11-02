@@ -1,0 +1,10 @@
+﻿@model Status
+<h3>Delete Status</h3>
+<form method="post" asp-action="Delete">
+	<input type="hidden" asp-for="StatusID" />
+	<label asp-for="StatusName"> Status Name</label>
+	<input asp-for="StatusName" class="form-control" readonly />
+	<p>Are you sure you want to delete this status?</p>
+	<button type="submit" class="btn btn-danger">Delete</button>
+	<a asp-controller="Status" asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

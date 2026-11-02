@@ -1,0 +1,130 @@
+﻿@model AISupportWebApp.ViewModels.TicketDetailsSearchViewModel
+
+@{
+    ViewData["Title"] = "Ticket Details";
+
+    // determine paging (optional) so numbering can reflect overall position
+    var pageQuery = Context?.Request?.Query["page"].ToString();
+    var pageSizeQuery = Context?.Request?.Query["pageSize"].ToString();
+    int page = 1;
+    int pageSize = 10;
+    int.TryParse(pageQuery, out page);
+    int.TryParse(pageSizeQuery, out pageSize);
+    var startIndex = (page <= 0 ? 0 : (page - 1) * (pageSize <= 0 ? 10 : pageSize));
+    var counter = startIndex;
+}
+
+<h4>Ticket Details</h4>
+
+<div class="card w-100">
+    <div class="card-body p-4">
+        <h5 class="card-title fw-semibold mb-4">@Model.TicketDetails.Ticket.Title</h5>
+        <p>@Model.TicketDetails.Ticket.Description</p>
+        <div class="table-responsive">
+            <table class="table text-nowrap mb-0 align-middle">
+                <tbody>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Ticket ID</td>
+                        <td class="pb-0 border-bottom-0">@Model.TicketDetails.Ticket.TicketID</td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Category</td>
+                        <td class="pb-0 border-bottom-0">@Model.TicketDetails.Ticket.Category?.CategoryName</td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Status</td>
+                        <td class="pb-0 border-bottom-0">@Model.TicketDetails.Ticket.Status?.StatusName</td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Assigned To</td>
+                        <td class="pb-0 border-bottom-0">
+                            @if (Model.TicketDetails.AssignedToUser != null)
+                            {
+                                @($"{Model.TicketDetails.AssignedToUser.FirstName} {Model.TicketDetails.AssignedToUser.LastName} (@{Model.TicketDetails.AssignedToUser.UserName})")
+                            }
+                            else
+                            {
+                                @(Model.TicketDetails.Ticket.AssignedTo ?? "—")
+                            }
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Created By</td>
+                        <td class="pb-0 border-bottom-0">
+                            @if (Model.TicketDetails.CreatedByUser != null)
+                            {
+                                @($"{Model.TicketDetails.CreatedByUser.FirstName} {Model.TicketDetails.CreatedByUser.LastName} (@{Model.TicketDetails.CreatedByUser.UserName})")
+                            }
+                            else
+                            {
+                                @(Model.TicketDetails.Ticket.CreatedBy ?? "—")
+                            }
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Created Date</td>
+                        <td class="pb-0 border-bottom-0">@Model.TicketDetails.Ticket.CreatedDate.ToString("yyyy-MM-dd HH:mm")</td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Resolved By</td>
+                        <td class="pb-0 border-bottom-0">
+                            @if (Model.TicketDetails.ResolvedByUser != null)
+                            {
+                                @($"{Model.TicketDetails.ResolvedByUser.FirstName} {Model.TicketDetails.ResolvedByUser.LastName} (@{Model.TicketDetails.ResolvedByUser.UserName})")
+                            }
+                            else
+                            {
+                                @(Model.TicketDetails.Ticket.ResolvedBy ?? "—")
+                            }
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="pb-0 border-bottom-0">Resolved Date</td>
+                        <td class="pb-0 border-bottom-0">@(Model.TicketDetails.Ticket.ResolvedDate?.ToString("yyyy-MM-dd HH:mm") ?? "—")</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="card-body">
+        <a asp-action="Index" class="btn btn-secondary">Back to list</a>
+        <a asp-action="Edit" asp-route-id="@Model.TicketDetails.Ticket.TicketID" class="btn btn-primary">Edit</a>
+    </div>
+</div>
+@if (User.IsInRole("Agent"))
+{
+    <div class="card mb-3">
+        <div class="card-body">
+            <div class="card">
+                <div class="card-body">
+                    <form method="get">
+                        <div class="mb-3 mb-sm-0">
+                            <input name="q" style="width: 90%;float: left;" class="form-control" value="@(Model.Query ?? (Context?.Request?.Query["q"].ToString() ?? string.Empty))" />
+                            <button type="submit" style="float: right;" class="btn btn-primary">Search</button>
+                        </div>
+                    </form>
+                </div>
+			</div>
+
+            <div class="card">
+                <div class="card-body">
+                    @if (Model.SearchResults != null)
+                    {
+                        <h6 class="card-title fw-semibold mb-4">Resolution Recommendation Count: @(Model.SearchResults.TotalCount ?? 0)</h6>
+                        @await foreach (var result in Model.SearchResults.GetResultsAsync())
+                        {
+                            counter++;
+                            <!-- increment for each rendered result -->
+                            <div class="alert alert-light" role="alert">
+                                <h5>@counter. @result.Document.Summary</h5>
+                                <p>@result.Document.Resolution</p>
+                                <p><b>Relevance Score:</b> @result.Score</p>
+                                @* <a asp-controller="KnowledgeBase" asp-action="Details" asp-route-id="@result.Document.ChunkId">Open</a> *@
+                            </div>
+                        }
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}

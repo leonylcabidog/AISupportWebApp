@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\services\\searchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\viewmodels\\ticketdetailssearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\viewmodels\\ticketdetailssearchviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\viewmodels\\ticketdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\viewmodels\\ticketdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\controllers\\knowledgebasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\models\\knowledgebaseindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\models\\knowledgebaseindex.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\models\\knowledgebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\models\\knowledgebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|c:\\users\\admin\\source\\repos\\aisupportwebapp\\aisupportwebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98219EF8-A85C-4372-ACCE-FA4E58B1A067}|AISupportWebApp\\AISupportWebApp.csproj|solutionrelative:aisupportwebapp\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "AISupportWebApp\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwBYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T05:10:18.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SearchService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Services\\SearchService.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Services\\SearchService.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Services\\SearchService.cs",
+              "RelativeToolTip": "AISupportWebApp\\Services\\SearchService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwDAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:51:46.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Program.cs",
+              "RelativeToolTip": "AISupportWebApp\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:55:33.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AISupportWebApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T22:49:37.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AISupportWebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAlwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T04:21:33.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "AISupportWebApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\appsettings.json",
+              "RelativeToolTip": "AISupportWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-02T21:53:15.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AISupportWebApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T01:31:32.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "KnowledgeBaseController.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Controllers\\KnowledgeBaseController.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Controllers\\KnowledgeBaseController.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Controllers\\KnowledgeBaseController.cs",
+              "RelativeToolTip": "AISupportWebApp\\Controllers\\KnowledgeBaseController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:57:44.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "AISupportWebApp\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwCIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-01T04:12:15.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketDetailsSearchViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\ViewModels\\TicketDetailsSearchViewModel.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\ViewModels\\TicketDetailsSearchViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\ViewModels\\TicketDetailsSearchViewModel.cs",
+              "RelativeToolTip": "AISupportWebApp\\ViewModels\\TicketDetailsSearchViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:07:51.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TicketDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\ViewModels\\TicketDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\ViewModels\\TicketDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\ViewModels\\TicketDetailsViewModel.cs",
+              "RelativeToolTip": "AISupportWebApp\\ViewModels\\TicketDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T05:11:26.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KnowledgeBaseIndex.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Models\\KnowledgeBaseIndex.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Models\\KnowledgeBaseIndex.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Models\\KnowledgeBaseIndex.cs",
+              "RelativeToolTip": "AISupportWebApp\\Models\\KnowledgeBaseIndex.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T21:44:57.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KnowledgeBase.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Models\\KnowledgeBase.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Models\\KnowledgeBase.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Models\\KnowledgeBase.cs",
+              "RelativeToolTip": "AISupportWebApp\\Models\\KnowledgeBase.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:34:50.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AISupportWebApp\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\AISupportWebApp\\AISupportWebApp\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AISupportWebApp\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T07:36:29.843Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
