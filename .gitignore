@@ -1,0 +1,11 @@
+# Ignore all hidden folders (folders starting with .)
+**/.[!.]*/
+
+# Ignore .NET build folders
+**/bin/
+**/obj/
+
+# Ignore Visual Studio files
+.vs/
+
+AISupportWebApp/bin/Debug/net9.0/appsettings.json
